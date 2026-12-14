@@ -1,0 +1,11 @@
+.local/
+.objects/
+.settings/
+.project/
+.tmh/
+.screenshots/
+.storage/
+*.log
+*.nupkg
+*.dll
+*.exe
